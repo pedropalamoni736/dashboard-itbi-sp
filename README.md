@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36816242/README.md)
+
 # ITBI em São Paulo: ETL e dashboard (2019 e 2026)
 
 Trata cerca de 300 mil guias de ITBI pagas na cidade de São Paulo e mostra o resultado em um dashboard interativo. Tudo em Python (pandas e Streamlit).
@@ -6,6 +6,9 @@ Trata cerca de 300 mil guias de ITBI pagas na cidade de São Paulo e mostra o re
 **[Acesse o dashboard](https://itbi-sp-pedro.streamlit.app/)**
 
 ![Comparativo 2019 x 2026](imagens/dashboard_comparativo.png)
+
+## Por que não usei banco de dados
+Os dados tratados do dashboard ocupam cerca de 5 MB, então o app lê direto um arquivo Parquet. Para esse volume, um banco de dados não era necessário.
 
 ## Principais resultados
 
