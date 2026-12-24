@@ -1,0 +1,4 @@
+dados_brutos/
+dados_tratados/*.csv
+dados_tratados/*.db
+__pycache__/

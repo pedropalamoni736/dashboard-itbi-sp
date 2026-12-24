@@ -1,0 +1,6 @@
+pandas>=2.2
+numpy
+pyarrow
+python-calamine
+plotly>=6
+streamlit>=1.50
