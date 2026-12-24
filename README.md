@@ -1,6 +1,24 @@
+[README.md](https://github.com/user-attachments/files/36816242/README.md)
 # ITBI em São Paulo: ETL e dashboard (2019 e 2026)
 
-Trata cerca de 300 mil guias de ITBI pagas na cidade de São Paulo e mostra o resultado em um dashboard interativo. Tudo em Python.
+Trata cerca de 300 mil guias de ITBI pagas na cidade de São Paulo e mostra o resultado em um dashboard interativo. Tudo em Python (pandas e Streamlit).
+
+**[Acesse o dashboard](https://itbi-sp-pedro.streamlit.app/)**
+
+![Comparativo 2019 x 2026](imagens/dashboard_comparativo.png)
+
+## Principais resultados
+
+Janeiro a outubro de 2026 contra o mesmo período de 2019:
+
+| Indicador | 2019 | 2026 | Variação |
+|---|---|---|---|
+| Transações | 82.296 | 192.832 | +134% |
+| Valor movimentado | R$ 49,6 bi | R$ 127,1 bi | +156% |
+| Preço mediano do m² | R$ 3.530 | R$ 4.947 | +40% |
+
+- Sem os imóveis na planta (uma estimativa), as transações subiram 45%.
+- A inflação do período foi de 46%, então o m² caiu cerca de 4% em termos reais.
 
 **Fluxo:** Excel da prefeitura → `etl.py` (pandas) → SQLite, CSV e Parquet → `app.py` (Streamlit)
 
@@ -38,9 +56,3 @@ Ficam em `linhas_excluidas.csv`, com o motivo: repetidas, valor abaixo de R$ 1.0
 - 2026 vai só até outubro. O comparativo usa janeiro a outubro nos dois anos.
 - O preço do m² usa só compra e venda de 100% de apartamentos e casas prontos.
 - O valor é o declarado pelo contribuinte.
-
-## Publicar de graça
-
-1. Crie um repositório público no GitHub e envie esta pasta, incluindo o arquivo `.parquet` e a pasta `.streamlit`.
-2. Entre em [share.streamlit.io](https://share.streamlit.io) com a sua conta do GitHub.
-3. Escolha o repositório, indique `app.py` como arquivo principal e clique em Deploy.
